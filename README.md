@@ -47,4 +47,4 @@ Aplicativo web mobile-first que une o visual e a mecânica do **Forest App (Seek
 
 1. Clone o repositório ou baixe o arquivo:
    ```bash
-   git clone https://github.com/seu-usuario/forest-decidapp.git
+   git clone https://dluanneves.github.io/forest-decidapp/
